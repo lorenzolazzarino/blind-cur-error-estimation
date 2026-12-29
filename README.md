@@ -4,7 +4,7 @@ Code and data for
 
 > L. Lazzarino, K. J. Pearce, N. Pritchard. *Blind error estimation for CUR approximation.* arXiv:2609.23810, 2026. <https://arxiv.org/abs/2609.23810>
 
-The paper's estimator approximates the Frobenius error of a CUR approximation by sampling the residual on `q` extra columns that were not used to build the CUR. The paper also gives bootstrap and Gaussian (Horvitz–Thompson) confidence intervals for it.
+The paper's estimator approximates the Frobenius error of a CUR approximation by sampling the residual on `q` extra columns that were not used to build the CUR. The paper also gives bootstrap and Gaussian confidence intervals for it.
 
 ## Contents
 
