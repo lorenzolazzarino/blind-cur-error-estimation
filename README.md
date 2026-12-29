@@ -63,8 +63,8 @@ No MATLAB is needed to redo the Fig. 6b intervals: `data/spectro-DS1/` is includ
 
 ## Notes
 
-- The Frankenstein matrix is called `"frankestain"` in the code. The paper lists its fourth block as `lotkin`, but the code that produced the figures uses `hilb` (`matrixdepot("hilb", 2500)`).
-- The bootstrap scripts write `bci*.csv` on the *squared* error scale. The paper plots their square roots (Algorithm 1, line 7). The Gaussian interval (`bci_gaussian*.csv`) is already on the Frobenius scale. Rerunning `fig6b-spectro-intervals.jl` reproduces the Gaussian bounds in `results/intervals/bci_spectro.csv` (`lower_n`, `upper_n`) exactly.
+- The Frankenstein matrix is called `"frankestain"` in the code.
+- The bootstrap scripts write `bci*.csv` on the *squared* error scale. 
 - In the code, the function `horowitz` computes the Gaussian interval of Section 5.1 (Horvitz–Thompson variance with the delta method).
 
 ## License
