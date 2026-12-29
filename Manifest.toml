@@ -2,7 +2,7 @@
 
 julia_version = "1.11.2"
 manifest_format = "2.0"
-project_hash = "71725b005f3be7d9f1ba2b7b1ec565fab6d17201"
+project_hash = "70f04b7449be6e9e88dc59e09ded597c7339f48b"
 
 [[deps.Accessors]]
 deps = ["CompositionsBase", "ConstructionBase", "Dates", "InverseFunctions", "MacroTools"]
