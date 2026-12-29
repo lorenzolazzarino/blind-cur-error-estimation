@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Blind error estimation for CUR approximation"
+authors:
+  - family-names: Lazzarino
+    given-names: Lorenzo
+  - family-names: Pearce
+    given-names: Katherine J.
+  - family-names: Pritchard
+    given-names: Nathaniel
+license: MIT
+preferred-citation:
+  type: article
+  title: "Blind error estimation for CUR approximation"
+  authors:
+    - family-names: Lazzarino
+      given-names: Lorenzo
+    - family-names: Pearce
+      given-names: Katherine J.
+    - family-names: Pritchard
+      given-names: Nathaniel
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2609.23810"
+  url: "https://arxiv.org/abs/2609.23810"
